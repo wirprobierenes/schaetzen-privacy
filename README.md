@@ -1,0 +1,2 @@
+# schaetzen-privacy
+Datenschutzerklärung
